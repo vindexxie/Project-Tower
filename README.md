@@ -1,12 +1,16 @@
 # Project Tower
 
-## About me
+## About Page
 
-I'm Laurent, the creator of Project Tower. I started Tower because I wanted to turn an idea for a Garry's Mod map into a place I could walk through, even as a newcomer to Valve's Hammer Editor.
+Project Tower (name pending) is an open-source, AI-powered mapping assistant for Valve’s Hammer Editor, initially targeting Garry’s Mod.
 
-My goal is to build a free, open-source AI assistant that lets you describe a space, see it take shape in Hammer, and refine it one conversation at a time. I want mappers to be able to ask for a small change, like moving a doorway or softening a light, and keep the rest of their work intact.
+The project aims to make Source Engine mapping more accessible to laymen by allowing users to design, construct, modify and troubleshoot maps through natural language, regardless of their technical experience.
 
-Project Tower is in development.
+From helping experienced mappers with individual tasks to constructing entire playable environments from a simple description, Tower is being developed to work alongside its users throughout the creative process.
+
+The long-term vision is to enable AI to independently plan, build, inspect, compile, playtest and refine maps while preserving creative control and existing human work.
+
+Project Tower is currently in active development. Its capabilities are experimental, and many of its intended features remain under development.
 
 ## License
 
