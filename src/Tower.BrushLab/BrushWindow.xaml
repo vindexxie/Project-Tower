@@ -1,0 +1,77 @@
+<Window x:Class="Tower.BrushLab.BrushWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="Borealis Map Interface  /  Brush Lab" Width="516" SizeToContent="Height" ResizeMode="CanMinimize"
+    WindowStartupLocation="CenterScreen" FontFamily="Segoe UI" FontSize="14" UseLayoutRounding="True"
+    Background="#151A20" Foreground="#F5F5F5" Loaded="Refresh" Closing="ClosingWindow">
+  <Window.Resources>
+    <Style TargetType="Button">
+      <Setter Property="Foreground" Value="#E5EAF0" />
+      <Setter Property="Background" Value="#35404D" />
+      <Setter Property="Padding" Value="14,8" />
+      <Setter Property="FontWeight" Value="SemiBold" />
+      <Setter Property="Cursor" Value="Hand" />
+      <Setter Property="Template">
+        <Setter.Value>
+          <ControlTemplate TargetType="Button">
+            <Border Background="{TemplateBinding Background}" Padding="{TemplateBinding Padding}">
+              <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" />
+            </Border>
+            <ControlTemplate.Triggers>
+              <Trigger Property="IsMouseOver" Value="True"><Setter Property="Opacity" Value=".84"/></Trigger>
+              <Trigger Property="IsEnabled" Value="False"><Setter Property="Opacity" Value=".45"/></Trigger>
+            </ControlTemplate.Triggers>
+          </ControlTemplate>
+        </Setter.Value>
+      </Setter>
+    </Style>
+    <Style x:Key="Eyebrow" TargetType="TextBlock">
+      <Setter Property="Foreground" Value="#AFBCCA"/>
+      <Setter Property="FontSize" Value="12"/>
+      <Setter Property="FontWeight" Value="SemiBold"/>
+    </Style>
+    <Style x:Key="Reading" TargetType="TextBlock">
+      <Setter Property="FontSize" Value="28"/>
+      <Setter Property="FontWeight" Value="SemiBold"/>
+      <Setter Property="Text" Value="—"/>
+    </Style>
+  </Window.Resources>
+  <StackPanel Margin="26,22,26,22">
+    <DockPanel>
+      <TextBlock FontWeight="Bold" FontSize="12" Foreground="#FFB565" Text="PROJECT TOWER    /    BRUSH LAB"/>
+      <TextBlock HorizontalAlignment="Right" Style="{StaticResource Eyebrow}" Text="GARRY’S MOD"/>
+    </DockPanel>
+    <TextBlock FontSize="26" FontWeight="SemiBold" Text="Ceiling light test" Margin="0,11,0,2"/>
+    <TextBlock Foreground="#B9C7D6" TextWrapping="Wrap" LineHeight="21"
+      Text="Tower opens a new test room, inserts a 128 × 32 × 4 brush, verifies it and runs Hammer’s Undo. No map is saved."/>
+    <TextBlock Text="TEST EDITOR" Margin="0,21,0,7" Style="{StaticResource Eyebrow}"/>
+    <DockPanel>
+      <Button DockPanel.Dock="Right" Name="Reload" Content="Refresh" Click="Refresh" Margin="8,0,0,0"/>
+      <ComboBox Name="Editors" DisplayMemberPath="Display" VerticalContentAlignment="Center"
+        SelectionChanged="SelectEditor" Padding="8,6" FontSize="13"/>
+    </DockPanel>
+    <CheckBox Name="Preserve" Content="Keep an earlier unsaved test brush in the room" IsChecked="True"
+              Foreground="#E5EAF0" VerticalContentAlignment="Center" Margin="0,14,0,18"/>
+    <Border Background="#232A2E" Padding="17,13">
+      <StackPanel>
+        <DockPanel>
+          <TextBlock Text="SOLIDS IN HAMMER" Style="{StaticResource Eyebrow}"/>
+          <TextBlock Text="Live readings" HorizontalAlignment="Right" Foreground="#AFBCCA" FontSize="12"/>
+        </DockPanel>
+        <UniformGrid Rows="1" Columns="3" Margin="0,12,0,0">
+          <StackPanel><TextBlock Name="Before" Style="{StaticResource Reading}"/><TextBlock Text="Before" Foreground="#C8D3DF"/></StackPanel>
+          <StackPanel><TextBlock Name="Inserted" Style="{StaticResource Reading}" Foreground="#FFB565"/><TextBlock Text="Inserted" Foreground="#C8D3DF"/></StackPanel>
+          <StackPanel><TextBlock Name="Undone" Style="{StaticResource Reading}" Foreground="#7CE5BB"/><TextBlock Text="After undo" Foreground="#C8D3DF"/></StackPanel>
+        </UniformGrid>
+      </StackPanel>
+    </Border>
+    <TextBlock Name="Stage" Text="Finding Hammer…" FontSize="17" FontWeight="SemiBold" Margin="0,17,0,4"/>
+    <TextBlock Name="Message" Foreground="#C1CDDA" TextWrapping="Wrap" MinHeight="60" LineHeight="20"/>
+    <DockPanel Margin="0,13,0,0">
+      <Button DockPanel.Dock="Right" Name="Stop" Content="Stop" Click="Cancel" IsEnabled="False" Width="85" Margin="10,0,0,0"/>
+      <Button Name="Start" Background="#FFB565" Foreground="#191B1E" Padding="14,11" IsEnabled="False"
+              Content="Insert, verify and undo" Click="Run"/>
+    </DockPanel>
+    <TextBlock Name="Report" Visibility="Collapsed" TextWrapping="Wrap" Margin="0,12,0,0" FontSize="12" Foreground="#AABACB"/>
+  </StackPanel>
+</Window>

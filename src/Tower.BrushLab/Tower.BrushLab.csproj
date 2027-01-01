@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <UseWPF>true</UseWPF>
+    <OutputType>WinExe</OutputType>
+    <AppHostDotNetSearch>AppRelative;EnvironmentVariable;Global</AppHostDotNetSearch>
+    <AppHostRelativeDotNet>..\..\.tools\dotnet</AppHostRelativeDotNet>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Tower.Hammer/Tower.Hammer.csproj" />
+  </ItemGroup>
+</Project>
