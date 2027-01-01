@@ -5,6 +5,8 @@
 
 Extract the whole ZIP, then open `artifacts/Borealis11/Borealis.exe`. Requires the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) for Windows x64.
 
+![Borealis Map Interface showing the ranger station chat, 3D map preview and five-segment walk results](docs/screenshots/borealis-ranger-station.png)
+
 ## About
 
 Borealis Map Interface (formerly Project Tower) is an open-source, AI-powered mapping assistant for Valve’s Hammer Editor, initially targeting Garry’s Mod.
