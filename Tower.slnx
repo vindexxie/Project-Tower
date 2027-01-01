@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="src/Tower.Desktop/Tower.Desktop.csproj" />
+  <Project Path="src/Tower.Core/Tower.Core.csproj" />
+  <Project Path="src/Tower.BrushLab/Tower.BrushLab.csproj" />
+  <Project Path="src/Tower.Mapping/Tower.Mapping.csproj" />
+  <Project Path="src/Tower.Hammer/Tower.Hammer.csproj" />
+  <Project Path="src/Tower.Lab/Tower.Lab.csproj" />
+  <Project Path="tests/Tower.Checks/Tower.Checks.csproj" />
+</Solution>
