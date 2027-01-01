@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <InternalsVisibleTo Include="Tower.Checks" />
+    <ProjectReference Include="../Tower.Mapping/Tower.Mapping.csproj" />
+    <ProjectReference Include="../Tower.Hammer/Tower.Hammer.csproj" />
+  </ItemGroup>
+</Project>
