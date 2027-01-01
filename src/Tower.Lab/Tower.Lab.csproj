@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AppHostDotNetSearch>AppRelative;EnvironmentVariable;Global</AppHostDotNetSearch>
+    <AppHostRelativeDotNet>..\..\.tools\dotnet</AppHostRelativeDotNet>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Tower.Core/Tower.Core.csproj" />
+    <ProjectReference Include="../Tower.Mapping/Tower.Mapping.csproj" />
+    <ProjectReference Include="../Tower.Hammer/Tower.Hammer.csproj" />
+  </ItemGroup>
+</Project>
