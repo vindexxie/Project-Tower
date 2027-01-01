@@ -1,7 +1,7 @@
 # BOREALIS <img src="src/Tower.Desktop/Borealis.svg" alt="" width="32" height="32"/>
 **MAP INTERFACE** · Windows x64 · Experimental preview
 
-[![Download Build 11](src/Tower.Desktop/Download.svg)](https://github.com/vindexxie/Project-Tower/releases/download/v11.0.0-preview.2/Borealis-Map-Interface-11-Windows-x64.zip)
+[![Download Build 11](src/Tower.Desktop/Download.svg)](https://github.com/vindexxie/Borealis-Mapping-Interface/releases/download/v11.0.0-preview.2/Borealis-Map-Interface-11-Windows-x64.zip)
 
 Extract the whole ZIP, then open `artifacts/Borealis11/Borealis.exe`. Requires the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) for Windows x64.
 
