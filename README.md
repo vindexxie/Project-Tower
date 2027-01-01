@@ -5,7 +5,13 @@
 
 Extract the whole ZIP, then open `artifacts/Borealis11/Borealis.exe`. Requires the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) for Windows x64.
 
-![Borealis Map Interface showing the ranger station chat, 3D map preview and five-segment walk results](docs/screenshots/borealis-ranger-station.png)
+## Screenshots
+
+| Ranger station in Borealis | Starting a new map |
+| :---: | :---: |
+| ![Borealis chat with a 3D preview of the ranger station and walk results](docs/screenshots/borealis-ranger-station.png) | ![Borealis welcome screen with an empty map grid](docs/screenshots/borealis-new-chat.png) |
+| **Ranger station in Garry’s Mod** | **Hilltop sculptures in Garry’s Mod** |
+| ![A striped lookout tower and illuminated doorway across a grassy rise](docs/screenshots/ranger-station.jpg) | ![Angular sculptures and a bench on a tiled terrace beside a grassy hill](docs/screenshots/hilltop-sculptures.jpg) |
 
 ## About
 
