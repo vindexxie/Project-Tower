@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/Tower.Core/Tower.Core.csproj" />
+    <ProjectReference Include="../../src/Tower.Mapping/Tower.Mapping.csproj" />
+    <ProjectReference Include="../../src/Tower.Hammer/Tower.Hammer.csproj" />
+  </ItemGroup>
+</Project>
