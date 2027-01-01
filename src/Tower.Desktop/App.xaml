@@ -1,0 +1,41 @@
+<Application x:Class="Tower.Desktop.App" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+ <Application.Resources>
+  <Geometry x:Key="Compass">M0,0H100V100H0Z M1.6,1.6H98.4V98.4H1.6Z M5,5 L47,5 L47,18 L28,18 L47,37 L47,47 L37,47 L18,28 L18,47 L5,47Z M53,47 L53,5 L66,5 L66,24 L85,5 L95,5 L95,15 L76,34 L95,34 L95,47Z M95,95 L53,95 L53,82 L72,82 L53,63 L53,53 L63,53 L82,72 L82,53 L95,53Z M47,53 L47,95 L34,95 L34,76 L15,95 L5,95 L5,85 L24,66 L5,66 L5,53Z </Geometry>
+  <DataTemplate x:Key="Wordmark">
+   <StackPanel Orientation="Horizontal">
+    <StackPanel VerticalAlignment="Center">
+     <TextBlock Text="BOREALIS" FontFamily="Segoe UI" FontWeight="Bold" FontSize="24" Foreground="#EFFCFF" LineHeight="26" LineStackingStrategy="BlockLineHeight"/>
+     <TextBlock Text="M A P   I N T E R F A C E" FontSize="10" FontWeight="SemiBold" Foreground="#51E5F5"/>
+    </StackPanel>
+    <Path Margin="12,0,0,0" Width="39" Height="39" Stretch="Uniform" Fill="#51E5F5" Data="{StaticResource Compass}"/>
+   </StackPanel>
+  </DataTemplate>
+  <Style x:Key="SquareToggle" TargetType="ToggleButton">
+   <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="ToggleButton">
+    <DockPanel Background="Transparent">
+     <Border x:Name="Box" Width="14" Height="14" BorderBrush="#96ABB2" BorderThickness="1" Margin="0,0,7,0">
+      <Border x:Name="Dot" Margin="2"/>
+     </Border>
+     <ContentPresenter VerticalAlignment="Center"/>
+    </DockPanel>
+    <ControlTemplate.Triggers>
+     <Trigger Property="IsChecked" Value="True"><Setter TargetName="Dot" Property="Background" Value="#51E5F5"/></Trigger>
+     <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="Box" Property="BorderBrush" Value="#51E5F5"/></Trigger>
+     <Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="Box" Property="BorderBrush" Value="White"/></Trigger>
+     <Trigger Property="IsEnabled" Value="False"><Setter TargetName="Box" Property="Opacity" Value="0.5"/></Trigger>
+    </ControlTemplate.Triggers>
+   </ControlTemplate></Setter.Value></Setter>
+  </Style>
+  <Style TargetType="RadioButton" BasedOn="{StaticResource SquareToggle}"/>
+  <Style TargetType="CheckBox" BasedOn="{StaticResource SquareToggle}"/>
+  <Style TargetType="Expander">
+   <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="Expander">
+    <StackPanel>
+     <ToggleButton x:Name="HeaderSite" Style="{StaticResource SquareToggle}" Foreground="{TemplateBinding Foreground}" Content="{TemplateBinding Header}" IsChecked="{Binding IsExpanded,RelativeSource={RelativeSource TemplatedParent},Mode=TwoWay}"/>
+     <ContentPresenter x:Name="Body" Visibility="Collapsed"/>
+    </StackPanel>
+    <ControlTemplate.Triggers><Trigger Property="IsExpanded" Value="True"><Setter TargetName="Body" Property="Visibility" Value="Visible"/></Trigger></ControlTemplate.Triggers>
+   </ControlTemplate></Setter.Value></Setter>
+  </Style>
+ </Application.Resources>
+</Application>

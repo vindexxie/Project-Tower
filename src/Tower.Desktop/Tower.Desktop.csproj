@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>Borealis</AssemblyName>
+    <RootNamespace>Tower.Desktop</RootNamespace>
+    <Product>Borealis Map Interface</Product>
+    <AssemblyTitle>Borealis Map Interface</AssemblyTitle>
+    <Version>11.0.0</Version>
+    <ApplicationIcon>Borealis.ico</ApplicationIcon>
+    <UseWPF>true</UseWPF>
+    <OutputType>WinExe</OutputType>
+    <AppHostDotNetSearch>AppRelative;EnvironmentVariable;Global</AppHostDotNetSearch>
+    <AppHostRelativeDotNet>..\..\.tools\dotnet</AppHostRelativeDotNet>
+  </PropertyGroup>
+  <ItemGroup><ProjectReference Include="../Tower.Core/Tower.Core.csproj" /></ItemGroup>
+</Project>
